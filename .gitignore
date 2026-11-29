@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+# Keep all course-required raw data, executed notebooks, figures and results tracked.
